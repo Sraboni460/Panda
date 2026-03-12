@@ -1,0 +1,683 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 0px;
+}
+.fa-solid.fa-bars {
+  font-size: 26px;
+}
+
+.navbar img {
+  height: 50px;
+}
+
+
+/* hero section */
+
+.hero-section{
+    background-color: #feeae9;
+    width: 100%;
+    display: flex;
+    border-radius: 15px;
+    padding: 30px 0px;
+}
+
+.hero-section .left{
+    width: 65%;
+    padding-left: 40px;
+  padding-top: 61px;
+
+
+}
+
+
+.hero-section .text h2 {
+  font-size: 45px;
+}
+
+.hero-section p {
+  width: 400px;
+  color: #5e5656;
+  margin: 18px 0px;
+  font-size: 13px;
+}
+
+.hero-section span {
+  color: #FF136F;
+  font-size: 26px;
+  font-weight: bold;
+  display: block;
+}
+
+.hero-section .btn {
+  padding: 5px 30px;
+  margin-top: 19px;
+  background: linear-gradient(to bottom,#df6794, #ee0761);
+  border: none;
+  color: white;
+}
+.hero-section .right{
+    width: 35%;
+
+}
+
+/* categories */
+
+.categories-container{
+    margin-top: 60px;
+}
+
+.categories-container h3 {
+  font-size: 22px;
+  margin-bottom: 13px;
+}
+.categories{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.categories h3{
+    display: block;
+}
+
+.categories .watch{
+    width: 30%;
+    background-color: #ff9c35;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+.categories .watch img{
+    height:62px;
+}
+
+.categories .bag{
+    width: 30%;
+    background-color: #ff136f;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+.categories .bag img{
+    height:62px;
+}
+
+.categories .shoes{
+    width: 30%;
+    background-color: #3f07f8;
+    color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+.categories .shoes img{
+    height:62px;
+}
+
+
+/* items */
+.shoes-item {
+  margin-top: 60px;
+}
+
+.shoes-item h3 {
+  font-size: 22px;
+  margin-bottom: 13px;
+}
+
+
+.shoes-card{
+    display: flex;
+    justify-content: space-evenly;
+    
+
+}
+.shoes-card .card-1{
+    width: 20%;
+   background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid gray;
+    display: flex;
+  flex-direction: column;
+  
+  align-items: center;
+    
+}
+
+.shoes-card .card-1 img{
+    width: 200px;
+    margin-bottom: 20px;
+}
+.shoes-card .card-1 h5{
+    font-size: 15px;
+}
+.shoes-card .card-1 p {
+  font-size: 9px;
+  text-align: center;
+  margin: 8px 0px;
+  color: #5e5656;
+}
+.shoes-card .card-1 span {
+  font-weight: bold;
+}
+
+.card-btn {
+  background-color: black;
+  color: white;
+  padding: 2px 20px;
+  border: none;
+  margin: 10px 0px;
+  border-radius: 5px;
+}
+
+/* card-2 */
+
+.shoes-card .card-2{
+    width: 20%;
+   background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid gray;
+    display: flex;
+  flex-direction: column;
+  
+  align-items: center;
+    
+}
+
+.shoes-card .card-2 img{
+    width: 200px;
+    margin-bottom: 20px;
+}
+.shoes-card .card-2 h5{
+    font-size: 15px;
+}
+.shoes-card .card-2 p {
+  font-size: 9px;
+  text-align: center;
+  margin: 8px 0px;
+  color: #5e5656;
+}
+.shoes-card .card-2 span {
+  font-weight: bold;
+}
+
+
+/* card-3 */
+.shoes-card .card-3{
+    width: 20%;
+   background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid gray;
+    display: flex;
+  flex-direction: column;
+  
+  align-items: center;
+    
+}
+
+.shoes-card .card-3 img{
+    width: 200px;
+    margin-bottom: 20px;
+}
+.shoes-card .card-3 h5{
+    font-size: 15px;
+}
+.shoes-card .card-3 p {
+  font-size: 9px;
+  text-align: center;
+  margin: 8px 0px;
+  color: #5e5656;
+}
+.shoes-card .card-3 span {
+  font-weight: bold;
+}
+
+
+/* backpack-item */
+
+/* items */
+.Backpack-item {
+  margin-top: 60px;
+}
+
+.Backpack-item h3 {
+  font-size: 22px;
+  margin-bottom: 13px;
+}
+
+
+.Backpack-card{
+    display: flex;
+    justify-content: space-evenly;
+    
+
+}
+.Backpack-card .card-1{
+    width: 20%;
+   background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid gray;
+    display: flex;
+  flex-direction: column;
+  
+  align-items: center;
+    
+}
+
+.Backpack-card .card-1 img{
+    width: 200px;
+    margin-bottom: 20px;
+}
+.Backpack-card .card-1 h5{
+    font-size: 15px;
+}
+.Backpack-card .card-1 p {
+  font-size: 9px;
+  text-align: center;
+  margin: 8px 0px;
+  color: #5e5656;
+}
+.Backpack-card .card-1 span {
+  font-weight: bold;
+}
+
+.card-btn {
+  background-color: black;
+  color: white;
+  padding: 2px 20px;
+  border: none;
+  margin: 10px 0px;
+  border-radius: 5px;
+}
+
+/* card-2 */
+
+.Backpack-card .card-2{
+    width: 20%;
+   background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid gray;
+    display: flex;
+  flex-direction: column;
+  
+  align-items: center;
+    
+}
+
+.Backpack-card .card-2 img{
+    width: 200px;
+    margin-bottom: 20px;
+}
+.Backpack-card .card-2 h5{
+    font-size: 15px;
+}
+.Backpack-card .card-2 p {
+  font-size: 9px;
+  text-align: center;
+  margin: 8px 0px;
+  color: #5e5656;
+}
+.Backpack-card .card-2 span {
+  font-weight: bold;
+}
+
+
+/* card-3 */
+.Backpack-card .card-3{
+    width: 20%;
+   background-color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    border: 2px solid gray;
+    display: flex;
+  flex-direction: column;
+  
+  align-items: center;
+    
+}
+
+.Backpack-card .card-3 img{
+    width: 200px;
+    margin-bottom: 20px;
+}
+.Backpack-card .card-3 h5{
+    font-size: 15px;
+}
+.Backpack-card .card-3 p {
+  font-size: 9px;
+  text-align: center;
+  margin: 8px 0px;
+  color: #5e5656;
+}
+.Backpack-card .card-3 span {
+  font-weight: bold;
+}
+
+
+/* newsletter section */
+
+.newsletter-section{
+    background-color: #fff2f1;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.newsletter-section h3 {
+  font-size: 24px;
+}
+.newsletter-section p {
+  color: #5e5656;
+ 
+ }
+
+
+.newsletter-section .center {
+  text-align: center;
+  padding: 100px 0px;
+}
+
+.newsletter-section .box {
+  margin-top: 16px;
+}
+
+.newsletter-section .box button{
+    padding: 5px 30px;
+  background: linear-gradient(to bottom,#df6794, #ee0761);
+  border: none;
+  color: white;
+  margin-left: -5px;
+}
+#box-input {
+  padding: 5px 37px;
+  border: none;
+ }
+
+
+
+
+
+
+
+
+
+@media (min-width: 992px) and (max-width: 1300px) {
+
+.container{
+    width: 90%;
+}
+
+/* hero section */
+
+   .hero-section .right img {
+  width: 100%;
+}
+
+
+.hero-section .text h2{
+    font-size: 36px;
+}
+
+.hero-section p{
+    width: 350px;
+    font-size: 12px;
+}
+
+.hero-section span{
+    font-size: 22px;
+}
+
+/* categories */
+
+.categories{
+    gap: 20px;
+}
+
+.categories .watch,
+.categories .bag,
+.categories .shoes{
+    width: 31%;
+}
+
+/* products */
+
+.shoes-card,
+.Backpack-card{
+    justify-content: space-between;
+}
+
+.shoes-card .card-1,
+.shoes-card .card-2,
+.shoes-card .card-3,
+.Backpack-card .card-1,
+.Backpack-card .card-2,
+.Backpack-card .card-3{
+    width: 28%;
+}
+
+.shoes-card img,
+.Backpack-card img{
+    width: 170px;
+}
+
+/* newsletter */
+
+#box-input{
+    padding: 5px 25px;
+}
+
+}
+
+/* Tablet Device */
+@media (max-width:992px){
+
+.container{
+    width:90%;
+}
+
+/* hero */
+
+.hero-section{
+    flex-direction: column;
+    text-align:center;
+}
+
+.hero-section .left{
+    width:100%;
+    padding:20px;
+}
+
+.hero-section .right{
+    width:100%;
+}
+
+.hero-section p{
+    width:100%;
+}
+
+/* categories */
+
+.categories{
+    flex-wrap: wrap;
+    gap:20px;
+}
+
+.categories .watch,
+.categories .bag,
+.categories .shoes{
+    width:48%;
+}
+
+/* products */
+
+.shoes-card,
+.Backpack-card{
+    flex-direction: column;
+    align-items:center;
+    gap:20px;
+}
+
+.shoes-card .card-1,
+.shoes-card .card-2,
+.shoes-card .card-3,
+.Backpack-card .card-1,
+.Backpack-card .card-2,
+.Backpack-card .card-3{
+    width:60%;
+}
+
+/* newsletter */
+
+#box-input{
+    padding:5px 20px;
+}
+
+}
+
+
+/* Mobile Device */
+@media (max-width:640px){
+
+.container{
+    width:95%;
+}
+
+/* navbar */
+
+.navbar img{
+    height:40px;
+}
+
+/* hero */
+
+   .hero-section .right img {
+  width: 100%;
+}
+
+.hero-section .text h2{
+    font-size:28px;
+}
+
+.hero-section span{
+    font-size:20px;
+}
+
+/* categories */
+
+.categories{
+    flex-direction: column;
+}
+
+.categories .watch,
+.categories .bag,
+.categories .shoes{
+    width:100%;
+    flex-direction: column;
+    justify-content:center;
+    gap:10px;
+    height:auto;
+    text-align:center;
+}
+
+.categories img{
+    height:50px;
+}
+
+/* products */
+
+.shoes-card .card-1,
+.shoes-card .card-2,
+.shoes-card .card-3,
+.Backpack-card .card-1,
+.Backpack-card .card-2,
+.Backpack-card .card-3{
+    width:100%;
+}
+
+.shoes-card img,
+.Backpack-card img{
+    width:150px;
+}
+
+/* newsletter */
+
+.newsletter-section .box{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+}
+
+#box-input{
+    width:80%;
+}
+
+.newsletter-section .box button{
+    width:120px;
+    margin-left:0;
+}
+
+}
+
+
+/* Small Mobile */
+@media (max-width:320px){
+
+
+    .hero-section .right img {
+  width: 100%;
+}
+
+
+
+.hero-section .text h2{
+    font-size:22px;
+}
+
+.hero-section p{
+    font-size:11px;
+}
+
+.hero-section span{
+    font-size:18px;
+}
+
+.newsletter-section h3{
+    font-size:20px;
+}
+
+}
